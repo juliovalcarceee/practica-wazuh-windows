@@ -1,0 +1,5 @@
+﻿Servicio WazuhSvc: Stopped
+NAME                               STATUS
+wazuh-practica-wazuh.dashboard-1   Exited (137) 4 seconds ago
+wazuh-practica-wazuh.indexer-1     Exited (143) 3 seconds ago
+wazuh-practica-wazuh.manager-1     Exited (0) Less than a second ago

@@ -1,0 +1,5 @@
+﻿Docker: 29.8.2 / servidor 29.8.2
+Compose: Docker Compose version v5.6.0
+OSType: linux
+Wazuh: 4.14.11
+Ruta de trabajo: C:\WazuhLab\wazuh-docker-4.14.11\single-node

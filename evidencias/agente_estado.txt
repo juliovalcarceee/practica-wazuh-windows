@@ -1,0 +1,14 @@
+﻿
+Status  Name     DisplayName
+------  ----     -----------
+Running WazuhSvc Wazuh      
+
+
+
+
+Wazuh agent_control. List of available agents:
+   ID: 000, Name: wazuh.manager (server), IP: 127.0.0.1, Active/Local
+   ID: 001, Name: Windows-Practica, IP: any, Active
+
+List of agentless devices:
+

@@ -1,0 +1,138 @@
+﻿{
+    "syscheck":  {
+                     "mode":  "realtime",
+                     "path":  "c:\\wazuhlab\\vigilada\\prueba.txt",
+                     "sha1_after":  "586a4c06888fb6072ecb7f11bc8e3cb908707607",
+                     "uname_after":  "Administradores",
+                     "mtime_after":  "2026-12-11T17:18:22",
+                     "attrs_after":  [
+                                         "ARCHIVE"
+                                     ],
+                     "size_after":  "20",
+                     "uid_after":  "S-1-5-32-544",
+                     "win_perm_after":  [
+                                            {
+                                                "allowed":  [
+                                                                "DELETE",
+                                                                "READ_CONTROL",
+                                                                "WRITE_DAC",
+                                                                "WRITE_OWNER",
+                                                                "SYNCHRONIZE",
+                                                                "READ_DATA",
+                                                                "WRITE_DATA",
+                                                                "APPEND_DATA",
+                                                                "READ_EA",
+                                                                "WRITE_EA",
+                                                                "EXECUTE",
+                                                                "READ_ATTRIBUTES",
+                                                                "WRITE_ATTRIBUTES"
+                                                            ],
+                                                "name":  "Administradores"
+                                            },
+                                            {
+                                                "allowed":  [
+                                                                "DELETE",
+                                                                "READ_CONTROL",
+                                                                "WRITE_DAC",
+                                                                "WRITE_OWNER",
+                                                                "SYNCHRONIZE",
+                                                                "READ_DATA",
+                                                                "WRITE_DATA",
+                                                                "APPEND_DATA",
+                                                                "READ_EA",
+                                                                "WRITE_EA",
+                                                                "EXECUTE",
+                                                                "READ_ATTRIBUTES",
+                                                                "WRITE_ATTRIBUTES"
+                                                            ],
+                                                "name":  "SYSTEM"
+                                            },
+                                            {
+                                                "allowed":  [
+                                                                "READ_CONTROL",
+                                                                "SYNCHRONIZE",
+                                                                "READ_DATA",
+                                                                "READ_EA",
+                                                                "EXECUTE",
+                                                                "READ_ATTRIBUTES"
+                                                            ],
+                                                "name":  "Usuarios"
+                                            },
+                                            {
+                                                "allowed":  [
+                                                                "DELETE",
+                                                                "READ_CONTROL",
+                                                                "SYNCHRONIZE",
+                                                                "READ_DATA",
+                                                                "WRITE_DATA",
+                                                                "APPEND_DATA",
+                                                                "READ_EA",
+                                                                "WRITE_EA",
+                                                                "EXECUTE",
+                                                                "READ_ATTRIBUTES",
+                                                                "WRITE_ATTRIBUTES"
+                                                            ],
+                                                "name":  "Usuarios autentificados"
+                                            }
+                                        ],
+                     "event":  "added",
+                     "md5_after":  "0ada6d9fba6f61ab3388d0d91becaefb",
+                     "sha256_after":  "9b3494c58f85a09e22f242500396f390832e39de53fd617ea8efe1523b1b9668"
+                 },
+    "agent":  {
+                  "ip":  "127.0.0.1",
+                  "name":  "Windows-Practica",
+                  "id":  "001"
+              },
+    "manager":  {
+                    "name":  "wazuh.manager"
+                },
+    "rule":  {
+                 "firedtimes":  1,
+                 "mail":  false,
+                 "level":  5,
+                 "pci_dss":  [
+                                 "11.5"
+                             ],
+                 "hipaa":  [
+                               "164.312.c.1",
+                               "164.312.c.2"
+                           ],
+                 "tsc":  [
+                             "PI1.4",
+                             "PI1.5",
+                             "CC6.1",
+                             "CC6.8",
+                             "CC7.2",
+                             "CC7.3"
+                         ],
+                 "description":  "File added to the system.",
+                 "groups":  [
+                                "ossec",
+                                "syscheck",
+                                "syscheck_entry_added",
+                                "syscheck_file"
+                            ],
+                 "id":  "554",
+                 "nist_800_53":  [
+                                     "SI.7"
+                                 ],
+                 "gpg13":  [
+                               "4.11"
+                           ],
+                 "gdpr":  [
+                              "II_5.1.f"
+                          ]
+             },
+    "decoder":  {
+                    "name":  "syscheck_new_entry"
+                },
+    "full_log":  "File \u0027c:\\wazuhlab\\vigilada\\prueba.txt\u0027 added\nMode: realtime\n",
+    "input":  {
+                  "type":  "log"
+              },
+    "@timestamp":  "2026-12-11T17:18:22.924Z",
+    "location":  "syscheck",
+    "id":  "1797009502.646095",
+    "timestamp":  "2026-12-11T17:18:22.924+0000"
+}

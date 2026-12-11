@@ -1,0 +1,10 @@
+﻿Consulta: agent.name: "Windows-Practica"  (consultada con el usuario lector)
+timestamp: 2026-12-10T19:44:07.411+0000
+agent.id: 001  agent.name: Windows-Practica
+rule.id: 503
+rule.description: Wazuh agent started.
+rule.level: 3
+full_log: ossec: Agent started: 'Windows-Practica->any'.
+
+Eventos con rule.level >= 5 del agente: 360
+Zona horaria del equipo: Romance Standard Time. El timestamp del evento se guarda en UTC (+0000); el panel lo muestra convertido a la zona del navegador.

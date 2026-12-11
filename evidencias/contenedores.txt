@@ -1,0 +1,4 @@
+﻿NAME                               IMAGE                           COMMAND                  SERVICE           CREATED         STATUS                  PORTS
+wazuh-practica-wazuh.dashboard-1   wazuh/wazuh-dashboard:4.14.11   "/entrypoint.sh"         wazuh.dashboard   2 seconds ago   Up Less than a second   127.0.0.1:8443->5601/tcp
+wazuh-practica-wazuh.indexer-1     wazuh/wazuh-indexer:4.14.11     "/entrypoint.sh openÔÇª"   wazuh.indexer     2 seconds ago   Up Less than a second   9200/tcp
+wazuh-practica-wazuh.manager-1     wazuh/wazuh-manager:4.14.11     "/init"                  wazuh.manager     2 seconds ago   Up 1 second             127.0.0.1:1514-1515->1514-1515/tcp

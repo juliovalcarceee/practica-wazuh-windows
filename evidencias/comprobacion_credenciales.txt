@@ -1,0 +1,3 @@
+﻿Contrasena antigua de admin -> HTTP 401 (rechazada); nueva -> HTTP 200
+API wazuh-wui nueva -> HTTP 200
+(sin contrasenas en este archivo)

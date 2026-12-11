@@ -1,0 +1,12 @@
+﻿Alerta de modificacion (regla 550)
+syscheck.path          : c:\wazuhlab\vigilada\prueba.txt
+syscheck.event         : modified
+syscheck.mode          : realtime
+syscheck.sha256_before : 9b3494c58f85a09e22f242500396f390832e39de53fd617ea8efe1523b1b9668   coincide con la huella previa al cambio: True
+syscheck.sha256_after  : 7651bd9fe826079a8e8d20af19da6a54c12565dd6bb68c319b9441450ef9109a   coincide con la huella final:            True
+timestamp (UTC)        : 2026-12-11T17:19:10.823+0000
+rule.id / level        : 550 / 7 - Integrity checksum changed.
+agent                  : 001 Windows-Practica
+
+Huella previa al cambio (Get-FileHash): 9B3494C58F85A09E22F242500396F390832E39DE53FD617EA8EFE1523B1B9668
+Huella final           (Get-FileHash): 7651BD9FE826079A8E8D20AF19DA6A54C12565DD6BB68C319B9441450EF9109A

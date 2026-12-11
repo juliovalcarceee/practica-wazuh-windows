@@ -1,0 +1,161 @@
+﻿{
+    "syscheck":  {
+                     "size_before":  "20",
+                     "uname_after":  "Administradores",
+                     "mtime_after":  "2026-12-11T17:19:10",
+                     "size_after":  "56",
+                     "md5_before":  "0ada6d9fba6f61ab3388d0d91becaefb",
+                     "win_perm_after":  [
+                                            {
+                                                "allowed":  [
+                                                                "DELETE",
+                                                                "READ_CONTROL",
+                                                                "WRITE_DAC",
+                                                                "WRITE_OWNER",
+                                                                "SYNCHRONIZE",
+                                                                "READ_DATA",
+                                                                "WRITE_DATA",
+                                                                "APPEND_DATA",
+                                                                "READ_EA",
+                                                                "WRITE_EA",
+                                                                "EXECUTE",
+                                                                "READ_ATTRIBUTES",
+                                                                "WRITE_ATTRIBUTES"
+                                                            ],
+                                                "name":  "Administradores"
+                                            },
+                                            {
+                                                "allowed":  [
+                                                                "DELETE",
+                                                                "READ_CONTROL",
+                                                                "WRITE_DAC",
+                                                                "WRITE_OWNER",
+                                                                "SYNCHRONIZE",
+                                                                "READ_DATA",
+                                                                "WRITE_DATA",
+                                                                "APPEND_DATA",
+                                                                "READ_EA",
+                                                                "WRITE_EA",
+                                                                "EXECUTE",
+                                                                "READ_ATTRIBUTES",
+                                                                "WRITE_ATTRIBUTES"
+                                                            ],
+                                                "name":  "SYSTEM"
+                                            },
+                                            {
+                                                "allowed":  [
+                                                                "READ_CONTROL",
+                                                                "SYNCHRONIZE",
+                                                                "READ_DATA",
+                                                                "READ_EA",
+                                                                "EXECUTE",
+                                                                "READ_ATTRIBUTES"
+                                                            ],
+                                                "name":  "Usuarios"
+                                            },
+                                            {
+                                                "allowed":  [
+                                                                "DELETE",
+                                                                "READ_CONTROL",
+                                                                "SYNCHRONIZE",
+                                                                "READ_DATA",
+                                                                "WRITE_DATA",
+                                                                "APPEND_DATA",
+                                                                "READ_EA",
+                                                                "WRITE_EA",
+                                                                "EXECUTE",
+                                                                "READ_ATTRIBUTES",
+                                                                "WRITE_ATTRIBUTES"
+                                                            ],
+                                                "name":  "Usuarios autentificados"
+                                            }
+                                        ],
+                     "sha256_before":  "9b3494c58f85a09e22f242500396f390832e39de53fd617ea8efe1523b1b9668",
+                     "mtime_before":  "2026-12-11T17:18:22",
+                     "mode":  "realtime",
+                     "path":  "c:\\wazuhlab\\vigilada\\prueba.txt",
+                     "sha1_after":  "99adf1860ee20f3cd92c423c17bf5d4b56851c06",
+                     "changed_attributes":  [
+                                                "size",
+                                                "mtime",
+                                                "md5",
+                                                "sha1",
+                                                "sha256"
+                                            ],
+                     "attrs_after":  [
+                                         "ARCHIVE"
+                                     ],
+                     "uid_after":  "S-1-5-32-544",
+                     "event":  "modified",
+                     "md5_after":  "fb8dba33d7e29a3c0593af935f809597",
+                     "sha1_before":  "586a4c06888fb6072ecb7f11bc8e3cb908707607",
+                     "sha256_after":  "7651bd9fe826079a8e8d20af19da6a54c12565dd6bb68c319b9441450ef9109a"
+                 },
+    "agent":  {
+                  "ip":  "127.0.0.1",
+                  "name":  "Windows-Practica",
+                  "id":  "001"
+              },
+    "manager":  {
+                    "name":  "wazuh.manager"
+                },
+    "rule":  {
+                 "mail":  false,
+                 "level":  7,
+                 "pci_dss":  [
+                                 "11.5"
+                             ],
+                 "hipaa":  [
+                               "164.312.c.1",
+                               "164.312.c.2"
+                           ],
+                 "tsc":  [
+                             "PI1.4",
+                             "PI1.5",
+                             "CC6.1",
+                             "CC6.8",
+                             "CC7.2",
+                             "CC7.3"
+                         ],
+                 "description":  "Integrity checksum changed.",
+                 "groups":  [
+                                "ossec",
+                                "syscheck",
+                                "syscheck_entry_modified",
+                                "syscheck_file"
+                            ],
+                 "nist_800_53":  [
+                                     "SI.7"
+                                 ],
+                 "gdpr":  [
+                              "II_5.1.f"
+                          ],
+                 "firedtimes":  1,
+                 "mitre":  {
+                               "technique":  [
+                                                 "Stored Data Manipulation"
+                                             ],
+                               "id":  [
+                                          "T1565.001"
+                                      ],
+                               "tactic":  [
+                                              "Impact"
+                                          ]
+                           },
+                 "id":  "550",
+                 "gpg13":  [
+                               "4.11"
+                           ]
+             },
+    "decoder":  {
+                    "name":  "syscheck_integrity_changed"
+                },
+    "full_log":  "File \u0027c:\\wazuhlab\\vigilada\\prueba.txt\u0027 modified\nMode: realtime\nChanged attributes: size,mtime,md5,sha1,sha256\nSize changed from \u002720\u0027 to \u002756\u0027\nOld modification time was: \u00271797009502\u0027, now it is \u00271797009550\u0027\nOld md5sum was: \u00270ada6d9fba6f61ab3388d0d91becaefb\u0027\nNew md5sum is : \u0027fb8dba33d7e29a3c0593af935f809597\u0027\nOld sha1sum was: \u0027586a4c06888fb6072ecb7f11bc8e3cb908707607\u0027\nNew sha1sum is : \u002799adf1860ee20f3cd92c423c17bf5d4b56851c06\u0027\nOld sha256sum was: \u00279b3494c58f85a09e22f242500396f390832e39de53fd617ea8efe1523b1b9668\u0027\nNew sha256sum is : \u00277651bd9fe826079a8e8d20af19da6a54c12565dd6bb68c319b9441450ef9109a\u0027\n",
+    "input":  {
+                  "type":  "log"
+              },
+    "@timestamp":  "2026-12-11T17:19:10.823Z",
+    "location":  "syscheck",
+    "id":  "1797009550.647398",
+    "timestamp":  "2026-12-11T17:19:10.823+0000"
+}
